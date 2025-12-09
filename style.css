@@ -84,7 +84,7 @@ input:focus{
 }
 .input{
     padding-top: 25px;
-    display: flex;    
+    display: flex;
     margin-left: -5px;
     margin-right: -5px;
     flex-wrap: wrap;
@@ -183,8 +183,8 @@ li .f-menu {
     transition: 0.5s;
 }
 select {
-    margin: 0;     
-    color: gray; 
+    margin: 0;
+    color: gray;
     width: 200px;
     appearance: none;
     box-sizing: border-box;
@@ -197,10 +197,10 @@ select {
   }
 select:focus{
         outline: 0;
-      }  
+      }
       option{
         color: black;
-      }  
+      }
 .other-links {
     padding: 10px 0px;
     margin-left: -20px;
